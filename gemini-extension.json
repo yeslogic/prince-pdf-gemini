@@ -1,0 +1,11 @@
+{
+  "name": "prince-pdf",
+  "version": "1.0.0",
+  "description": "Convert HTML, Markdown, and XML documents to PDF using Prince",
+  "mcpServers": {
+    "prince": {
+      "httpUrl": "https://prince.cloud/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
